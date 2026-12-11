@@ -75,7 +75,7 @@ The car can move $10$ more units using the leftover gasoline. The total distance
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T05:16:08.748Z  
+**Submitted:** 2026-12-11T05:17:21.633Z  
 
 ```java
 import java.util.*;
